@@ -4,7 +4,7 @@ In my thesis, I prove that evacuating a two-row tableau corresponds to reflectin
 
 [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean) computes evacuation by repeated jeu de taquin slides. The theorem `slidingEvacuationTable` gives the same five results. The two files are independent: within the sliding file, `slidingAgreesWithCupReflection` compares the sliding computation with a compact encoding of cup reflection.
 
-In my master’s thesis, I prove the ray-preservation lemma: a weak edge between two-row tableaux is evacuation-adapted if and only if the associated cup diagrams have the same set of unmatched ray positions. In [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean), `rayCriterion32' formalises the lemma for shape (3,2), where each cup diagram has just one unmatched ray.
+In my master’s thesis, I prove the ray-preservation lemma: a weak edge between two-row tableaux is evacuation-adapted if and only if the associated cup diagrams have the same set of unmatched ray positions. In [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean), `rayCriterion32` formalises the lemma for shape (3,2), where each cup diagram has just one unmatched ray.
 
 ## From edges to connected components
 
