@@ -12,4 +12,6 @@ A weak edge swaps consecutive labels $i$ and $i+1$. It is evacuation-adapted if 
 - `reachIffSameRays` extends this criterion to paths. In particular, equal rays guarantee that a path exists.
 - `diagrammaticComponents` lists the three components shown above.
 
-These results cover all five standard tableaux of shape (3,2). The general reflection rule for other shapes is outside the scope of this example. The goal is to in the future provide a Lean-certified proof of the reflection Lemma and the ray preservation Lemma, which would offer insight into to what extent we can make diagrammatic reasoning visible in a proof assistant like Lean.
+These results cover all five standard tableaux of shape (3,2). The general reflection rule for other shapes is outside the scope of this example. 
+
+The goal is to in the future provide a Lean-certified proof of the reflection Lemma and the ray preservation Lemma, which would offer insight into to what extent we can make diagrammatic reasoning visible in a proof assistant like Lean.
