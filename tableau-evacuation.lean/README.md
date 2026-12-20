@@ -60,5 +60,4 @@ the diagram makes the pattern and its structural consequences easier to
 see. 
 
 Proving the diagrammatic rule (ray position or reflection lemma) is a separate
-task that will be in the future* Lean certified by another file (not just for 
-the 32 example) that will be completed in the future.
+task that will be Lean certified by another file in the future.
