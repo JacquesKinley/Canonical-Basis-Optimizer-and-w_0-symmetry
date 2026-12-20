@@ -6,12 +6,12 @@ This repository contains SageMath implementations and Lean 4 formalisations rela
 
 This repository contains three principal computational contributions developed for my thesis on $$w_0$$-symmetric bases of Specht modules.
 
-**1. Evacuation-Adapted Weak Bruhat Graphs**
+**1. Evacuation-Adapted Weak Bruhat Graphs (Sagemath)**
 
 Consider the weak Bruhat graph with nodes as standard Young tableaux. We say an $$s_i$$-labelled edge $$T$$ -- $$s_i$$ -- $$T'$$ in $$\mathcal{B}^\lambda$$ is evacuation-adapted if $$ev(T)$$ -- $$s_{n-i}$$ -- $$ev(T')$$ is also an edge in $\mathcal{B}^\lambda$.
 We include a SageMath implementation for constructing evacuation-adapted subgraphs of weak Bruhat graphs and determining their connected components for partitions $$\lambda\vdash n$$.
 
-**2. Formal Verification of Evacuation and Ray Positions**
+**2. Formal Verification of Evacuation and Ray Positions (Lean 4)**
 
 For the partition $\lambda=(3,2)$, we formalise Schützenberger's evacuation in Lean 4 using two complementary constructions: successive jeu de taquin slides and reflection of the associated cup diagrams.The computation verifies 
 the reflection lemma for all five standard Young tableaux of shape $(3,2)$ and establishes the following characterisation of evacuation-adapted edges:
