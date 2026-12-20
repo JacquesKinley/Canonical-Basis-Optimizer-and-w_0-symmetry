@@ -15,7 +15,7 @@ We include a SageMath implementation for constructing evacuation-adapted subgrap
 
 For the partition $\lambda=(3,2)$, we formalise Schützenberger's evacuation in Lean 4 using two complementary combinatorial constructions: successive jeu de taquin slides and reflection of the associated cup diagrams. The computation verifies the reflection lemma (evacuation is a reflection about the vertical axis of the cup diagram) for all five associated standard Young tableaux of shape $(3,2)$. 
 
-Furthermore, we establish the following alternative characterisation of evacuation-adapted edges: A weak Bruhat edge $$T$$ -- $$s_i$$ -- $$T'$$ is evacuation-adapted if and only if Cup($T$) and Cup($T'$) have the same ray positions.
+Furthermore, we establish an alternative characterisation of evacuation-adapted edges: A weak Bruhat edge $$T$$ -- $$s_i$$ -- $$T'$$ is evacuation-adapted if and only if Cup($T$) and Cup($T'$) have the same ray positions.
 
 We formally prove that two tableaux (in the (3,2) case) belong to the same
 connected component of the evacuation-adapted weak Bruhat graph if and
