@@ -19,7 +19,7 @@ Furthermore, we establish an alternative characterisation of evacuation-adapted 
 
 We formally prove that two tableaux (in the (3,2) case) belong to the same
 connected component of the evacuation-adapted weak Bruhat graph if and
-only if their ray positions coincide. A Lean-certified proof of this theorem in general is a future goal.
+only if their ray positions coincide. A Lean-certified proof of this theorem in general is a future goal, a proof of this theorem is provided in my thesis.
 
 
 **3. Evacuation-Constrained KL Left-Cell Optimization**
