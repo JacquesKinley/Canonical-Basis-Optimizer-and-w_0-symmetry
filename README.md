@@ -1,6 +1,6 @@
 # Canonical Basis Optimizer and $$w_0$$-Symmetry
 
-This repository contains SageMath code developed as part of my thesis on $$w_0$$-symmetric bases of the Specht module.
+This repository contains SageMath implementations and Lean 4 formalisations related to my research on $w_0$-symmetric bases of Specht modules.
 
 ## Main Contributions
 
