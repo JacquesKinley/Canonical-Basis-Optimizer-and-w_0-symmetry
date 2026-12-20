@@ -4,7 +4,7 @@ One can prove (as I do in my thesis) that evacuation of a tableau corresponds to
 
 [**Sliding and rays**](Evacuation32/SlidingAndRays.lean) computes evacuation by repeated jeu de taquin slides. The theorem `slidingEvacuationTable` gives the same five results. The two files are independent. Within the sliding file, `slidingAgreesWithCupReflection` checks the output against a compact encoding of reflection. A non-trivial lemma that I prove in my master's thesis is that an edge between two tableaux is evacuation-adapted if and only if their associated cup diagrams  have the same set of unmatched ray positions. This lemma offers an alternative way to view the evacuation map by diagrammatic means, offering another lens to view our standard Young tableaux.
 
-A comparison of the sliding version of evacuation vs the ray reveals that the latter offers a much cleaner shortcut when it comes to proof formalisation. Furthermore, It allows us to more easily uncover the mathematical landscape surrounding the algebraic structure.
+A comparison of the sliding version vs the ray lemma version of evacuation reveals that the latter offers a much cleaner shortcut when it comes to proof formalisation. Furthermore, It allows us to more easily uncover the mathematical landscape surrounding the algebraic structure.
 
 ## From edges to connected components
 
