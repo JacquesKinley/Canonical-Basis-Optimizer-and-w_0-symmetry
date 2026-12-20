@@ -11,7 +11,23 @@ This repository contains three principal computational contributions developed f
 Consider the weak Bruhat graph with nodes as standard Young tableaux. We say an $$s_i$$-labelled edge $$T$$ -- $$s_i$$ -- $$T'$$ in $$\mathcal{B}^\lambda$$ is evacuation-adapted if $$ev(T)$$ -- $$s_{n-i}$$ -- $$ev(T')$$ is also an edge in $\mathcal{B}^\lambda$.
 We include a SageMath implementation for constructing evacuation-adapted subgraphs of weak Bruhat graphs and determining their connected components for partitions $$\lambda\vdash n$$.
 
-**2. Evacuation-Constrained KL Left-Cell Optimization**
+**2. Formal Verification of Evacuation and Ray Positions in Lean 4**
+
+For the partition $\lambda=(3,2)$, we formalise Schützenberger's evacuation in Lean 4 using two complementary constructions: successive jeu de taquin slides and reflection of the associated cup diagrams.
+
+The computation verifies the reflection lemma for all five standard
+Young tableaux of shape $(3,2)$ and establishes the following
+characterisation of evacuation-adapted edges:
+
+A weak Bruhat edge is evacuation-adapted if and only if its endpoints
+have identical ray positions in their associated cup diagrams.
+
+Furthermore, we formally prove that two tableaux (in the (3,2) case) belong to the same
+connected component of the evacuation-adapted weak Bruhat graph if and
+only if their ray positions coincide. A Lean-certified proof of this theorem in general is a future goal.
+
+
+**3. Evacuation-Constrained KL Left-Cell Optimization**
 
 An extension of Goertzen and Williamson's canonical-basis optimization implementation, incorporating the additional longest-element intertwining constraint
 
@@ -21,7 +37,7 @@ $$
 
 This allows the investigation of extremal invariant simplicial cones over $$w_0$$-symmetric bases of the Specht module.
 
-**3. Young–Kazhdan–Lusztig Base-Change Matrix Computations**
+**4. Young–Kazhdan–Lusztig Base-Change Matrix Computations**
 
 (File: YoungSeminormalToKLBaseChange.sage) Computes exact base-change matrices between the standard polytabloid basis, Young's monic seminormal basis, and the Kazhdan–Lusztig left-cell basis.
 
@@ -36,26 +52,6 @@ expressing Young's seminormal basis vectors in Kazhdan–Lusztig coordinates.
 The implementation uses rational arithmetic, checks the generator-intertwining equations exactly, and measures the distance of the transition matrix from the identity.
 
 This provides an independent computational tool for comparing the two bases in one base-change matrix.
-
-**4. Formal Verification of Evacuation and Ray Positions in Lean 4**
-
-For the partition $\lambda=(3,2)$, we formalise Schützenberger evacuation
-in Lean 4 using two complementary constructions: successive jeu de taquin
-slides and reflection of the associated cup diagrams.
-
-The computation verifies the reflection lemma for all five standard
-Young tableaux of shape $(3,2)$ and establishes the following
-characterisation of evacuation-adapted edges:
-
-A weak Bruhat edge is evacuation-adapted if and only if its endpoints
-have identical ray positions in their associated cup diagrams.
-
-Furthermore, we formally prove that two tableaux belong to the same
-connected component of the evacuation-adapted weak Bruhat graph if and
-only if their ray positions coincide.
-
-This provides a diagrammatic characterisation of the three connected
-components in the $(3,2)$ case.
 
 
 ## Requirements
