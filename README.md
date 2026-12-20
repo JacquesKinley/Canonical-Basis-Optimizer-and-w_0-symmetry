@@ -1,34 +1,55 @@
-# Tableau evacuation in Lean 4
+# Canonical Basis Optimizer and $$w_0$$-Symmetry
 
-What determines whether two standard Young tableaux of shape (3,2) are connected by evacuation-adapted moves? For these five tableaux, one label suffices. Two tableaux are connected exactly when their cup diagrams have the same unmatched label, called the **ray**.
+This repository contains SageMath code developed as part of my thesis on $$w_0$$-symmetric bases of the Specht module.
 
-| Ray | Connected component | Images under evacuation, in order |
-|---|---|---|
-| 5 | t1, t2 | t4, t5 |
-| 3 | t3 | t3 |
-| 1 | t4, t5 | t1, t2 |
+## Main Contributions
 
-## Two ways to compute evacuation
+This repository contains three principal computational contributions developed for my thesis on $$w_0$$-symmetric bases of Specht modules.
 
-[**Cup reflection**](Evacuation32/CupReflection.lean) gives the geometric picture. Scan labels 1 through 5, pairing each bottom-row label with the most recent unmatched top-row label. Reflect the diagram by sending each label $i$ to $6-i$, then read off the rows. The theorem `cupReflectionTable` records the five results.
+**1. Evacuation-Adapted Weak Bruhat Graphs**
 
-[**Sliding and rays**](Evacuation32/SlidingAndRays.lean) computes evacuation by repeated jeu de taquin slides. The theorem `slidingEvacuationTable` gives the same five results. The two files are independent. Within the sliding file, `slidingAgreesWithCupReflection` checks the output against a compact encoding of reflection.
+Consider the weak Bruhat graph with nodes as standard Young tableaux. We say an $$s_i$$-labelled edge $$T$$ -- $$s_i$$ -- $$T'$$ in $$\mathcal{B}^\lambda$$ is evacuation-adapted if $$ev(T)$$ -- $$s_{n-i}$$ -- $$ev(T')$$ is also an edge in $\mathcal{B}^\lambda$.
+We include a SageMath implementation for constructing evacuation-adapted subgraphs of weak Bruhat graphs and determining their connected components for partitions $$\lambda\vdash n$$.
 
-## From edges to connected components
+**2. Evacuation-Constrained KL Left-Cell Optimization**
 
-A weak edge swaps consecutive labels $i$ and $i+1$. It is evacuation-adapted if its evacuated endpoints are related by the swap indexed by $5-i$.
+An extension of Goertzen and Williamson's canonical-basis optimization implementation, incorporating the additional longest-element intertwining constraint
 
-- `rayCriterion32` shows that a weak edge is adapted exactly when its endpoints have the same ray.
-- `reachIffSameRays` extends this criterion to paths. In particular, equal rays guarantee that a path exists.
-- `diagrammaticComponents` lists the three components shown above.
+$$
+A^{-1}PA=E.
+$$
 
-These results cover all five standard tableaux of shape (3,2). The general reflection rule for other shapes is outside the scope of this example.
+This allows the investigation of extremal invariant simplicial cones over $$w_0$$-symmetric bases of the Specht module.
 
-## Check the files
+**3. Young–Kazhdan–Lusztig Base-Change Matrix Computations**
 
-With Lean 4 installed, run these commands from the repository root. Both files use only libraries bundled with Lean.
+(File: YoungSeminormalToKLBaseChange.sage) Computes exact base-change matrices between the standard polytabloid basis, Young's monic seminormal basis, and the Kazhdan–Lusztig left-cell basis.
 
-```sh
-lean Evacuation32/CupReflection.lean
-lean Evacuation32/SlidingAndRays.lean
-```
+In particular, it computes
+
+$$
+A_{\mathbb{KL}}^{-1}A_{\mathbb{Y}},
+$$
+
+expressing Young's seminormal basis vectors in Kazhdan–Lusztig coordinates.
+
+The implementation uses rational arithmetic, checks the generator-intertwining equations exactly, and measures the distance of the transition matrix from the identity.
+
+This provides an independent computational tool for comparing the two bases in one base-change matrix.
+
+
+## Requirements
+
+- SageMath
+- Gurobi and `gurobipy` (for optimization)
+- NumPy
+- `tqdm`
+- A C compiler and Nguyen's `wgraph.c` (for KL left-cell computations)
+
+## Attribution
+
+The optimization code builds upon work from Tom Goertzen's [canonical-basis-optimizer](https://github.com/TomGoertzen/canonical-basis-optimizer) repository, associated with the paper *Kazhdan–Lusztig Basis and Optimization* by Tom Goertzen and Geordie Williamson.
+
+The code in this repository includes modifications for evacuation constraints, last-letter tableau ordering, and direct optimization over upper-unitriangular base-change matrices.
+
+See `THIRD_PARTY.md` for further attribution.R
