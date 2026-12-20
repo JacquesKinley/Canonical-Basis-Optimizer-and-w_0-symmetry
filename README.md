@@ -4,7 +4,7 @@ This repository contains SageMath implementations and Lean 4 formalisations rela
 
 ## Main Contributions
 
-This repository contains three principal computational contributions developed for my thesis on $$w_0$$-symmetric bases of Specht modules.
+This repository contains four principal computational contributions developed for my thesis on $$w_0$$-symmetric bases of Specht modules.
 
 **1. Evacuation-Adapted Weak Bruhat Graphs (Sagemath)**
 
