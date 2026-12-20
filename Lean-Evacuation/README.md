@@ -4,13 +4,13 @@ In my thesis, I prove that evacuating a two-row tableau corresponds to reflectin
 
 [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean) computes evacuation by repeated jeu de taquin slides. The theorem `slidingEvacuationTable` gives the same five results. The two files are independent: within the sliding file, `slidingAgreesWithCupReflection` compares the sliding computation with a compact encoding of cup reflection.
 
-In my master’s thesis, I prove the ray-preservation lemma, which offers an alternative means to compute evacuation: a weak Bruhat edge between two-row tableaux is evacuation-adapted if and only if the associated cup diagrams have the same set of unmatched ray positions. In [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean), `rayCriterion32` formalises the lemma for shape (3,2), where each cup diagram has just one unmatched ray.
+In my master’s thesis, I prove the ray-preservation lemma: a weak Bruhat edge between two-row tableaux is evacuation-adapted if and only if the associated cup diagrams have the same set of unmatched ray positions. In [**Sliding and rays**](https://github.com/JacquesKinley/Canonical-Basis-Optimizer-and-w_0-symmetry/blob/main/Lean-Evacuation/Evacuation32/SlidingAndRays.lean), `rayCriterion32` formalises the lemma for shape (3,2), where each cup diagram has just one unmatched ray.
 
 ## From edges to connected components
 
 A weak edge swaps consecutive labels $i$ and $i+1$. It is evacuation-adapted if its evacuated endpoints are related by the swap indexed by $5-i$.
 
-- `rayCriterion32` shows that a weak edge is adapted exactly when its endpoints have the same ray.
+- `rayCriterion32` shows that a weak Bruhat edge is adapted exactly when each associated cup diagram has the same set of unmatched ray positions.
 - `reachIffSameRays` extends this criterion to paths. In particular, equal rays guarantee that a path exists.
 - `diagrammaticComponents` lists the three components shown above.
 
