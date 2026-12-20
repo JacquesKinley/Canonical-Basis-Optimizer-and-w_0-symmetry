@@ -1,4 +1,4 @@
-## Two ways to compute evacuation
+## Two ways to compute evacuation of SYT(3,2)
 
 [**Cup reflection**](Evacuation32/CupReflection.lean) gives the geometric picture. Scan labels 1 through 5, pairing each bottom-row label with the most recent unmatched top-row label. Reflect the diagram by sending each label $i$ to $6-i$, then read off the rows. The theorem `cupReflectionTable` records the five results.
 
