@@ -11,7 +11,7 @@ This repository contains three principal computational contributions developed f
 Consider the weak Bruhat graph with nodes as standard Young tableaux. We say an $$s_i$$-labelled edge $$T$$ -- $$s_i$$ -- $$T'$$ in $$\mathcal{B}^\lambda$$ is evacuation-adapted if $$ev(T)$$ -- $$s_{n-i}$$ -- $$ev(T')$$ is also an edge in $\mathcal{B}^\lambda$.
 We include a SageMath implementation for constructing evacuation-adapted subgraphs of weak Bruhat graphs and determining their connected components for partitions $$\lambda\vdash n$$.
 
-**2. Formal Verification of Evacuation and Ray Positions in Lean 4**
+**2. Formal Verification of Evacuation and Ray Positions**
 
 For the partition $\lambda=(3,2)$, we formalise Schützenberger's evacuation in Lean 4 using two complementary constructions: successive jeu de taquin slides and reflection of the associated cup diagrams.The computation verifies 
 the reflection lemma for all five standard Young tableaux of shape $(3,2)$ and establishes the following characterisation of evacuation-adapted edges:
